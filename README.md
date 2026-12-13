@@ -138,7 +138,7 @@ Conversation History and Co-authorship
 The assessment requires complete original AI conversations in the root prompts/ directory or as public share links recorded there. Every assessment-related session must be included without summarisation or conversion, except for permitted redactions of credentials, personal information and local file paths.
 
 AI-assisted commits must include the required co-author trailer, for example:
-Co-authored-by: ChatGPT <AI@users.noreply.github.com>
+Co-authored-by: ChatGPT 
 The completeness of the conversation archive and final commit history must be verified before submission.
 14. Additional Documentation
 The following are intended documentation locations. Links should be activated only after the corresponding files or directories have been created:
