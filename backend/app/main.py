@@ -1,4 +1,3 @@
-
 """
 Application Entry Point
 
@@ -15,8 +14,7 @@ from fastapi import FastAPI
 
 from app.database import Base, engine
 from app import models
-from app.routers import auth
-
+from app.routers import auth, events, bookings
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -44,8 +42,10 @@ app = FastAPI(
 )
 
 
-# Register authentication routes with the main application.
+# Register application-specific API routers.
 app.include_router(auth.router)
+app.include_router(events.router)
+app.include_router(bookings.router)
 
 
 @app.get("/api/health", tags=["Health"])
